@@ -1,0 +1,129 @@
+{
+  "programLibrary": {
+    "exerciseDefs": [
+      {
+        "id": "ex.back.squat",
+        "name": "Back Squat",
+        "primaryMuscle": "Quadriceps",
+        "secondaryMuscle": "Glutes",
+        "equipment": "Barbell",
+        "movementPattern": "Squat"
+      },
+      {
+        "id": "ex.bp",
+        "name": "Barbell Bench Press",
+        "primaryMuscle": "Pectorals",
+        "secondaryMuscle": "Triceps",
+        "equipment": "Barbell",
+        "movementPattern": "Horizontal Press"
+      },
+      {
+        "id": "ex.row.cable",
+        "name": "Seated Cable Row",
+        "primaryMuscle": "Latissimus Dorsi",
+        "secondaryMuscle": "Rhomboids",
+        "equipment": "Cable Machine",
+        "movementPattern": "Horizontal Pull"
+      }
+      ],
+    "program": {
+      "id": "prog.5x5.base",
+      "level": "beginner",
+      "metadata": {
+        "title": "Linear 5×5 Intro",
+        "author": "Red Kroda",
+        "created": "2025-09-29",
+        "version": 1.1,
+        "target": "General Strength",
+        "phase": "Base"
+      },
+      "parameters": {
+        "load": { "unit": "kg", "value": "default" },
+        "rest": { "unit": "s", "value": "standard" },
+        "intensityType": "percent_1RM"
+      },
+      "weeks": [
+        {
+          "number": 1,
+          "days": [
+            {
+              "name": "Day 1",
+              "focus": "Lower",
+              "blocks": [
+                {
+                  "kind": "main",
+                  "exerciseRef": { "idref": "ex.back.squat" },
+                  "scheme": {
+                    "sets": [
+                      { "index": 1, "reps": 5, "loadPercent": 0.70, "tempo": "3-0-1", "restSeconds": { "unit": "s", "value": 120 } },
+                      { "index": 2, "reps": 5, "loadPercent": 0.70, "tempo": "3-0-1", "restSeconds": { "unit": "s", "value": 120 } },
+                      { "index": 3, "reps": 5, "loadPercent": 0.70, "tempo": "3-0-1", "restSeconds": { "unit": "s", "value": 120 } },
+                      { "index": 4, "reps": 5, "loadPercent": 0.70, "tempo": "3-0-1", "restSeconds": { "unit": "s", "value": 120 } },
+                      { "index": 5, "reps": 5, "loadPercent": 0.70, "tempo": "3-0-1", "restSeconds": { "unit": "s", "value": 120 } }
+                    ]
+                  },
+                  "notes": "Start conservative if no recent 1RM."
+                },
+                {
+                  "kind": "accessory",
+                  "exerciseRef": { "idref": "ex.row.cable" },
+                  "scheme": {
+                    "sets": [
+                      { "index": 1, "reps": 10, "rpe": 7.5, "restSeconds": { "unit": "s", "value": 90 } },
+                      { "index": 2, "reps": 10, "rpe": 7.5, "restSeconds": { "unit": "s", "value": 90 } },
+                      { "index": 3, "reps": 10, "rpe": 7.5, "restSeconds": { "unit": "s", "value": 90 } }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Day 2",
+              "focus": "Upper",
+              "blocks": [
+                {
+                  "kind": "main",
+                  "exerciseRef": { "idref": "ex.bp" },
+                  "scheme": {
+                    "sets": [
+                      { "index": 1, "reps": 5, "loadPercent": 0.70, "tempo": "2-0-2", "restSeconds": { "unit": "s", "value": 120 } },
+                      { "index": 2, "reps": 5, "loadPercent": 0.70, "tempo": "2-0-2", "restSeconds": { "unit": "s", "value": 120 } },
+                      { "index": 3, "reps": 5, "loadPercent": 0.70, "tempo": "2-0-2", "restSeconds": { "unit": "s", "value": 120 } },
+                      { "index": 4, "reps": 5, "loadPercent": 0.70, "tempo": "2-0-2", "restSeconds": { "unit": "s", "value": 120 } },
+                      { "index": 5, "reps": 5, "loadPercent": 0.70, "tempo": "2-0-2", "restSeconds": { "unit": "s", "value": 120 } }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "days": [
+            {
+              "name": "Day 1",
+              "focus": "Lower",
+              "blocks": [
+                {
+                  "kind": "main",
+                  "exerciseRef": { "idref": "ex.back.squat" },
+                  "scheme": {
+                    "sets": [
+                      { "index": 1, "reps": 5, "loadPercent": 0.72, "restSeconds": { "unit": "s", "value": 120 } },
+                      { "index": 2, "reps": 5, "loadPercent": 0.72, "restSeconds": { "unit": "s", "value": 120 } }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "scheduling": {
+        "startDate": "2025-10-01",
+        "daysPerWeek": 3
+      }
+    }
+  }
+}

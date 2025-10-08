@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<program-library xmlns="https://example.org/gym/1.0"
+                 xmlns:g="https://example.org/gym/1.0">
+
+  <exercise-defs>
+    <exercise-def id="ex.back.squat">
+      <name>Back Squat</name>
+      <primary-muscle>Quadriceps</primary-muscle>
+      <secondary-muscle>Glutes</secondary-muscle>
+      <equipment>Barbell</equipment>
+      <movement-pattern>Squat</movement-pattern>
+    </exercise-def>
+
+    <exercise-def id="ex.bp">
+      <name>Barbell Bench Press</name>
+      <primary-muscle>Pectorals</primary-muscle>
+      <secondary-muscle>Triceps</secondary-muscle>
+      <equipment>Barbell</equipment>
+      <movement-pattern>Horizontal Press</movement-pattern>
+    </exercise-def>
+
+    <exercise-def id="ex.row.cable">
+      <name>Seated Cable Row</name>
+      <primary-muscle>Latissimus Dorsi</primary-muscle>
+      <secondary-muscle>Rhomboids</secondary-muscle>
+      <equipment>Cable Machine</equipment>
+      <movement-pattern>Horizontal Pull</movement-pattern>
+    </exercise-def>
+  </exercise-defs>
+
+  <program id="prog.5x5.base" level="beginner">
+    <metadata>
+      <title>Linear 5×5 Intro</title>
+      <author>Red Kroda</author>
+      <created>2025-09-29</created>
+      <version>1.1</version>
+      <target>General Strength</target>
+      <phase>Base</phase>
+    </metadata>
+
+    <parameters>
+      <load unit="kg">default</load>
+      <rest unit="s">standard</rest>
+      <intensity-type>percent_1RM</intensity-type>
+    </parameters>
+
+    <weeks>
+      <week number="1">
+        <day name="Day 1" focus="Lower">
+          <g:block kind="main">
+            <exercise-ref idref="ex.back.squat"/>
+            <scheme>
+              <set index="1">
+                <reps>5</reps>
+                <load-percent>0.70</load-percent>
+                <tempo>3-0-1</tempo>
+                <rest-seconds unit="s">120</rest-seconds>
+              </set>
+              <set index="2">
+                <reps>5</reps>
+                <load-percent>0.70</load-percent>
+                <tempo>3-0-1</tempo>
+                <rest-seconds unit="s">120</rest-seconds>
+              </set>
+              <set index="3">
+                <reps>5</reps>
+                <load-percent>0.70</load-percent>
+                <tempo>3-0-1</tempo>
+                <rest-seconds unit="s">120</rest-seconds>
+              </set>
+              <set index="4">
+                <reps>5</reps>
+                <load-percent>0.70</load-percent>
+                <tempo>3-0-1</tempo>
+                <rest-seconds unit="s">120</rest-seconds>
+              </set>
+              <set index="5">
+                <reps>5</reps>
+                <load-percent>0.70</load-percent>
+                <tempo>3-0-1</tempo>
+                <rest-seconds unit="s">120</rest-seconds>
+              </set>
+            </scheme>
+            <notes>Start conservative if no recent 1RM.</notes>
+          </g:block>
+
+          <g:block kind="accessory">
+            <exercise-ref idref="ex.row.cable"/>
+            <scheme>
+              <set index="1">
+                <reps>10</reps>
+                <rpe>7.5</rpe>
+                <rest-seconds unit="s">90</rest-seonds>
+              </set>
+              <set index="2">
+                <reps>10</reps>
+                <rpe>7.5</rpe>
+                <rest-seconds unit="s">90</rest-seconds>
+              </set>
+              <set index="3">
+                <reps>10</reps>
+                <rpe>7.5</rpe>
+                <rest-seconds unit="s">90</rest-seconds>
+              </set>
+            </scheme>
+          </g:block>
+        </day>
+
+        <day name="Day 2" focus="Upper">
+          <block kind="main">
+            <exercise-ref idref="ex.bp"/>
+            <scheme>
+              <set index="1">
+                <reps>5</reps>
+                <load-percent>0.70</load-percent>
+                <tempo>2-0-2</tempo>
+                <rest-seconds unit="s">120</rest-seconds>
+              </set>
+              <set index="2">
+                <reps>5</reps>
+                <load-percent>0.70</load-percent>
+                <tempo>2-0-2</tempo>
+                <rest-seconds unit="s">120</rest-seconds>
+              </set>
+              <set index="3">
+                <reps>5</reps>
+                <load-percent>0.70</load-percent>
+                <tempo>2-0-2</tempo>
+                <rest-seconds unit="s">120</rest-seconds>
+              </set>
+              <set index="4">
+                <reps>5</reps>
+                <load-percent>0.70</load-percent>
+                <tempo>2-0-2</tempo>
+                <rest-seconds unit="s">120</rest-seconds>
+              </set>
+              <set index="5">
+                <reps>5</reps>
+                <load-percent>0.70</load-percent>
+                <tempo>2-0-2</tempo>
+                <rest-seconds unit="s">120</rest-seconds>
+              </set>
+            </scheme>
+          </block>
+        </day>
+      </week>
+
+      <week number="2">
+        <day name="Day 1" focus="Lower">
+          <block kind="main">
+            <exercise-ref idref="ex.back.squat"/>
+            <scheme>
+              <set index="1">
+                <reps>5</reps>
+                <load-percent>0.72</load-percent>
+                <rest-seconds unit="s">120</rest-seconds>
+              </set>
+              <set index="2">
+                <reps>5</reps>
+                <load-percent>0.72</load-percent>
+                <rest-seconds unit="s">120</rest-seconds>
+              </set>
+            </scheme>
+          </block>
+        </day>
+      </week>
+    </weeks>
+
+    <scheduling>
+      <start-date>2025-10-01</start-date>
+      <days-per-week>3</days-per-week>
+    </scheduling>
+  </program>
+</program-library>
