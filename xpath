@@ -1,0 +1,9 @@
+1.
+/descendant::exercise-defs
+/descendant::exercise-defs/ancestor::*
+/descendant::exercise-defs/descendant::*
+/descendant::exercise-defs/following-sibling::*
+/descendant::exercise-defs/preceding-sibling::*
+/descendant::exercise-defs/following::*
+/descendant::exercise-defs/preceding::*
+/descendant::exercise-defs/attribute::*

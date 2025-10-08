@@ -90,7 +90,7 @@
               <set index="1">
                 <reps>10</reps>
                 <rpe>7.5</rpe>
-                <rest-seconds unit="s">90</rest-seonds>
+                <rest-seconds unit="s">90</rest-seconds>
               </set>
               <set index="2">
                 <reps>10</reps>
